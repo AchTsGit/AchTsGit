@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working as a Data Management and Data Governance advisor.
 
-- 📫 How to reach me: 
+- 📫 How to reach me: https://www.linkedin.com/in/atsitsonis/
 
 
 <!--
